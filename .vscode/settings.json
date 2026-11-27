@@ -1,0 +1,16 @@
+{
+    "files.associations": {
+        "iostream": "cpp",
+        "ostream": "cpp",
+        "ratio": "cpp",
+        "typeindex": "cpp",
+        "typeinfo": "cpp",
+        "random": "cpp",
+        "regex": "cpp"
+    },
+    
+    "C_Cpp.intelliSenseEngine": "default",
+    "C_Cpp.errorSquiggles": "enabled",
+    "C_Cpp.workspaceParsingPriority": "medium",
+    "code-runner.runInTerminal": true
+}
